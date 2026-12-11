@@ -1,0 +1,82 @@
+{
+  "prices": {
+    "repo": "Dumpsterdogs/GoldLedger",
+    "tag": "prices"
+  },
+  "addons": [
+    {
+      "name": "GoldLedger",
+      "folder": "GoldLedger",
+      "repo": "Dumpsterdogs/GoldLedger",
+      "allowGoldLedger": true,
+      "inplace": true
+    },
+    {
+      "name": "Questie",
+      "folder": "Questie",
+      "repo": "Questie/Questie"
+    },
+    {
+      "name": "QuestieDB",
+      "folder": "QuestieDB",
+      "repo": "Questie/QuestieDB",
+      "needs": "Questie"
+    },
+    {
+      "name": "QuestieTrace",
+      "folder": "QuestieTrace",
+      "repo": "Questie/QuestieTrace",
+      "needs": "Questie"
+    },
+    {
+      "name": "ForeverCore",
+      "folder": "ForeverCore",
+      "repo": "cjber/forever-core"
+    },
+    {
+      "name": "SkillUpForever",
+      "folder": "SkillUpForever",
+      "repo": "cjber/skillup-forever"
+    },
+    {
+      "name": "RXPGuides",
+      "folder": "RXPGuides",
+      "repo": "RestedXP/RXPGuides"
+    },
+    {
+      "name": "WhatsTraining",
+      "folder": "WhatsTraining",
+      "repo": "fusionpit/WhatsTraining"
+    },
+    {
+      "name": "TomTom",
+      "folder": "TomTom",
+      "wowi": 7032
+    },
+    {
+      "name": "Auctionator",
+      "folder": "Auctionator",
+      "slug": "auctionator"
+    },
+    {
+      "name": "Baganator",
+      "folder": "Baganator",
+      "slug": "baganator"
+    },
+    {
+      "name": "Leatrix_Plus",
+      "folder": "Leatrix_Plus",
+      "curse": 94855
+    },
+    {
+      "name": "GatherLite",
+      "folder": "GatherLite",
+      "curse": 334918
+    },
+    {
+      "name": "OpenMap",
+      "folder": "OpenMap",
+      "curse": 1735937
+    }
+  ]
+}

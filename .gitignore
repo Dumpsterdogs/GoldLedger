@@ -1,0 +1,9 @@
+# never commit personal data or keys
+GoldLedger/Feed/
+config.json
+*.token
+GoldLedger/Updater/state.json
+GoldLedger/Updater/update.log
+GoldLedger/Updater/backup/
+GoldLedger/Updater/curseforge-key.txt
+dist/

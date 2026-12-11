@@ -1,0 +1,44 @@
+## Interface: 16001
+## Title: GoldLedger
+## Notes: Gold/hr and session tracking, AH prices and flips (hourly from the guild), raid market watch, farm and drop rates, disenchant odds, gank tracker and a guild leaderboard.
+## IconTexture: Interface\AddOns\GoldLedger\Media\GoldLedgerIcon
+## Category: Gold making
+## Author: Juston
+## Version: 1.21.0-guild
+## X-License: GPL-3.0-or-later (recipe data from SkillUp Forever, node data from GatherLite)
+## SavedVariables: GoldLedgerDB
+## OptionalDeps: Baganator, TomTom, Questie, QuestieDB, GatherLite
+
+GoldLedger.lua
+GLData.lua
+GLFarmData.lua
+GLNodeData.lua
+GLFeedData.lua
+GLHistData.lua
+GLRouteData.lua
+GLFoodData.lua
+GLUI.lua
+GLPrice.lua
+GLMarket.lua
+GLCraft.lua
+GLBags.lua
+GLDeals.lua
+GLAuctions.lua
+GLFarm.lua
+GLGather.lua
+GLHarvest.lua
+GLGoals.lua
+GLLoot.lua
+GLGanks.lua
+GLGuild.lua
+GLLayer.lua
+GLAddons.lua
+GLSpin.lua
+GLJack.lua
+GLSpeed.lua
+GLReport.lua
+GLRaid.lua
+GLWish.lua
+GLFood.lua
+GLSettings.lua
+GLSetup.lua
